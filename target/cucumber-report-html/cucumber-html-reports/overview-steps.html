@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>ExecutionResult</td>
+        <td>1</td>
+      <td>16 Nov 2025, 12:10</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.click_login_button()</td>
+              <td>7</td>
+              <td class="duration" data-value="911401971">0.911</td>
+              <td class="duration" data-value="911401971">1.172</td>
+              <td class="duration" data-value="6379813800">6.379</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.go_to_application_with_link()</td>
+              <td>7</td>
+              <td class="duration" data-value="3484541528">3.484</td>
+              <td class="duration" data-value="3484541528">10.262</td>
+              <td class="duration" data-value="24391790700">24.391</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.login_should_fail_with_no_logout_button_should_be_there()</td>
+              <td>6</td>
+              <td class="duration" data-value="2062189566">2.062</td>
+              <td class="duration" data-value="2062189566">3.048</td>
+              <td class="duration" data-value="12373137400">12.373</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.login_should_pass_logout_button_should_there()</td>
+              <td>1</td>
+              <td class="duration" data-value="1738369500">1.738</td>
+              <td class="duration" data-value="1738369500">1.738</td>
+              <td class="duration" data-value="1738369500">1.738</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.open_any_browser()</td>
+              <td>7</td>
+              <td class="duration" data-value="8393486700">8.393</td>
+              <td class="duration" data-value="8393486700">8.550</td>
+              <td class="duration" data-value="58754406900">58.754</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_empty_password()</td>
+              <td>2</td>
+              <td class="duration" data-value="529285100">0.529</td>
+              <td class="duration" data-value="529285100">0.812</td>
+              <td class="duration" data-value="1058570200">1.058</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_empty_user()</td>
+              <td>2</td>
+              <td class="duration" data-value="3610831100">3.610</td>
+              <td class="duration" data-value="3610831100">3.836</td>
+              <td class="duration" data-value="7221662200">7.221</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_invalid_password()</td>
+              <td>2</td>
+              <td class="duration" data-value="1315562650">1.315</td>
+              <td class="duration" data-value="1315562650">1.669</td>
+              <td class="duration" data-value="2631125300">2.631</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_invalid_user()</td>
+              <td>2</td>
+              <td class="duration" data-value="4037822650">4.037</td>
+              <td class="duration" data-value="4037822650">4.627</td>
+              <td class="duration" data-value="8075645300">8.075</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_valid_password()</td>
+              <td>3</td>
+              <td class="duration" data-value="1008013500">1.008</td>
+              <td class="duration" data-value="1008013500">1.054</td>
+              <td class="duration" data-value="3024040500">3.024</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.bdd.login.StepDef.put_valid_user()</td>
+              <td>3</td>
+              <td class="duration" data-value="2579312400">2.579</td>
+              <td class="duration" data-value="2579312400">3.890</td>
+              <td class="duration" data-value="7737937200">7.737</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>11</td>
+            <td>42</td>
+            <td class="duration">3.175</td>
+            <td class="duration">58.754</td>
+            <td class="duration">2:13.386</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
